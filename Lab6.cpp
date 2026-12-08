@@ -14,7 +14,7 @@ void Array24(); // завдання 1 декларація функці
 // Перетворити масив, збільшивши кожен його лемент на початкове значення елемента AK.
 void Array65();// завдання 2 декларація функці
 
-// Декларації допоміжних функцій введення для завдання 4 (щоб main їх бачив)
+// Декларації допоміжних функцій 
 int getValidInt(const string& prompt, int minVal, int maxVal);
 double getValidDouble(const string& prompt);
 
